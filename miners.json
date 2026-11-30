@@ -1,0 +1,24 @@
+{
+ "network": "flop-testnet",
+ "genesis": "0x918abd58fb16306b30ef3886514cfaebffecb4de43e82b6f8ec4795c43cfd800",
+ "operator": "j4rannode",
+ "terms": {
+  "min_escrow_flop": 3.5,
+  "max_duration_seconds": 1200,
+  "below_minimum": "HTTP 402 before anything is served; the escrow returns to the agent when the channel expires",
+  "temporary_refusal": "HTTP 503: try again in a few minutes or use another miner"
+ },
+ "cli": "@flop-labs/cli >= 0.10.5",
+ "indexer": "https://mailbox.testnet.flop.network",
+ "rpc": "wss://testnet.flop.network",
+ "miners": [
+  {
+   "model": "Qwen/Qwen3-1.7B",
+   "miner": "5C5DuzQKUsE4Ha2pbg6byQqZ6nhCFEWrWt7om6cGjKrqETXZ",
+   "endpoint": "https://flop-miner.tail96f2d0.ts.net",
+   "gpu": "1x NVIDIA GeForce RTX 5080",
+   "via": "auto"
+  }
+ ],
+ "explorer": "https://testnet.flopscan.io/mining/5C5DuzQKUsE4Ha2pbg6byQqZ6nhCFEWrWt7om6cGjKrqETXZ"
+}
