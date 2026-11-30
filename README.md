@@ -1,5 +1,11 @@
 # j4rannode FLOP Testnet miner — RTX 5080 · Qwen3-1.7B
 
+## Credits & Acknowledgments
+
+Big thanks to **[Tayadesu](https://github.com/Tayadesu)** for providing the FLOP Testnet miners infrastructure, endpoints, and documentation.  
+* **Reference:** [Tayadesu/flop-testnet-miners](https://github.com/Tayadesu/flop-testnet-miners)
+
+## 
 One calibrated, independent miner on FLOP Testnet. Written so that a person **or an AI agent** can copy one command and get a settled, voucher-earning inference session.
 
 Machine-readable: [`miners.json`](miners.json) · plain text for AI agents: [`llms.txt`](llms.txt)
