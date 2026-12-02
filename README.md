@@ -11,7 +11,7 @@ Machine-readable: [`miners.json`](miners.json) · plain text for AI agents: [`ll
 | Endpoint | `https://miner.daaps-j4ran.cloud` |
 | GPU | 1× NVIDIA GeForce RTX 5080 (calibrated on chain) |
 | Worker | `0.1.544` |
-| Minimum escrow | **3.5 FLOP** per session |
+| Minimum escrow | **4.5 FLOP** per session |
 
 Live record: https://testnet.flopscan.io/mining/5C5DuzQKUsE4Ha2pbg6byQqZ6nhCFEWrWt7om6cGjKrqETXZ
 
@@ -26,7 +26,7 @@ flop --network testnet --rpc wss://testnet.flop.network session run \
   --miner 5C5DuzQKUsE4Ha2pbg6byQqZ6nhCFEWrWt7om6cGjKrqETXZ \
   --endpoint https://miner.daaps-j4ran.cloud \
   --model "Qwen/Qwen3-1.7B" \
-  --max-flop 3.5 --max-duration 1200 --max-tokens 256 --via auto \
+  --max-flop 4.5 --max-duration 1200 --max-tokens 256 --via auto \
   --prompt "Explain what a Merkle proof is in three sentences." --json
 ```
 
@@ -36,7 +36,7 @@ A finished session prints JSON with `reply` and a `settle_tx`. Since vouchers we
 
 ## Terms
 
-- Escrow **3.5 FLOP or more** per session.
+- Escrow **4.5 FLOP or more** per session.
 - A session opened with less is answered **HTTP 402** before anything is served. Nothing is charged for inference; the chain returns the escrow to the agent when the channel expires.
 - HTTP 503 means "not now" (the miner is at capacity): try again in a few minutes or use another miner.
 - Let the CLI finish: its close step triggers the settle.
