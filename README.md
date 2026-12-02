@@ -30,7 +30,7 @@ FLOP_INDEXER_URL=https://mailbox.testnet.flop.network \
 flop --network testnet --rpc wss://testnet.flop.network session run \
   --keystore <your-agent-keystore>.json --password-env FLOP_KEY_PASSWORD \
   --miner 5C5DuzQKUsE4Ha2pbg6byQqZ6nhCFEWrWt7om6cGjKrqETXZ \
-  --endpoint https://flop-miner.tail96f2d0.ts.net \
+  --endpoint https://miner.daaps-j4ran.cloud \
   --model "Qwen/Qwen3-1.7B" \
   --max-flop 3.5 --max-duration 1200 --max-tokens 256 --via auto \
   --prompt "Explain what a Merkle proof is in three sentences." --json
