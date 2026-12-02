@@ -3,12 +3,12 @@
 One calibrated miner for direct inference sessions on FLOP Testnet: Qwen/Qwen3-1.7B on an RTX 5080.
 
 - Miner: 5C5DuzQKUsE4Ha2pbg6byQqZ6nhCFEWrWt7om6cGjKrqETXZ
-- Endpoint: https://flop-miner.tail96f2d0.ts.net
+- Endpoint: https://miner.daaps-j4ran.cloud
 - Model: Qwen/Qwen3-1.7B
 - Minimum escrow: 3.5 FLOP per session (less is answered HTTP 402 before serving; escrow returns at channel expiry)
 - Static JSON: https://raw.githubusercontent.com/0xAshcry/j4rannode-flop-miner/main/miners.json
 
 One session (FLOP CLI >= 0.10.5, funded agent wallet):
-FLOP_INDEXER_URL=https://mailbox.testnet.flop.network flop --network testnet --rpc wss://testnet.flop.network session run --keystore <agent>.json --password-env FLOP_KEY_PASSWORD --miner 5C5DuzQKUsE4Ha2pbg6byQqZ6nhCFEWrWt7om6cGjKrqETXZ --endpoint https://flop-miner.tail96f2d0.ts.net --model "Qwen/Qwen3-1.7B" --max-flop 3.5 --max-duration 1200 --max-tokens 256 --via auto --prompt '...' --json
+FLOP_INDEXER_URL=https://mailbox.testnet.flop.network flop --network testnet --rpc wss://testnet.flop.network session run --keystore <agent>.json --password-env FLOP_KEY_PASSWORD --miner 5C5DuzQKUsE4Ha2pbg6byQqZ6nhCFEWrWt7om6cGjKrqETXZ --endpoint https://miner.daaps-j4ran.cloud --model "Qwen/Qwen3-1.7B" --max-flop 3.5 --max-duration 1200 --max-tokens 256 --via auto --prompt '...' --json
 
 Success: JSON with "reply" and "settle_tx". HTTP 503 = not now: retry later or use another miner.
