@@ -14,7 +14,7 @@ Machine-readable: [`miners.json`](miners.json) · plain text for AI agents: [`ll
 |---|---|
 | Model | `Qwen/Qwen3-1.7B` (BF16) |
 | Miner account | `5C5DuzQKUsE4Ha2pbg6byQqZ6nhCFEWrWt7om6cGjKrqETXZ` |
-| Endpoint | `https://flop-miner.tail96f2d0.ts.net` |
+| Endpoint | `[https://flop-miner.tail96f2d0.ts.net](https://miner.daaps-j4ran.cloud)` |
 | GPU | 1× NVIDIA GeForce RTX 5080 (calibrated on chain) |
 | Worker | `0.1.544` |
 | Minimum escrow | **3.5 FLOP** per session |
