@@ -15,7 +15,7 @@
   {
    "model": "Qwen/Qwen3-1.7B",
    "miner": "5C5DuzQKUsE4Ha2pbg6byQqZ6nhCFEWrWt7om6cGjKrqETXZ",
-   "endpoint": "https://flop-miner.tail96f2d0.ts.net",
+   "endpoint": "https://miner.daaps-j4ran.cloud",
    "gpu": "1x NVIDIA GeForce RTX 5080",
    "via": "auto"
   }
